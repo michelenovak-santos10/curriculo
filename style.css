@@ -154,7 +154,7 @@ body {
     align-items: center;
     gap: 20px;
     background-color: #fcb4f893; /* Cor do cabeçalho */
-    color: rgb(255, 24, 24);
+    color: rgb(172, 14, 14);
     padding: 20px;
     border-radius: 10px;
 }
@@ -193,7 +193,7 @@ body {
 
 /* Títulos das seções */
 .secao h2 {
-    color: #1f4e79;
+    color: #a10345;
     margin-bottom: 10px;
     font-size: 24px;
 }
@@ -217,11 +217,15 @@ li {
     Caixa dos projetos.
     Pode ser usada para destacar experiências ou trabalhos escolares.
 */
+.bntsite{
+color:rgb(167, 19, 56);
+background-color: rgba(247, 108, 154, 0.788);
+}
 .projeto {
     background-color: #f2f6fa;
     padding: 15px;
     margin-top: 10px;
-    border-left: 5px solid #1f4e79;
+    border-left: 5px solid #ff0040f1;
     border-radius: 6px;
 }
 
